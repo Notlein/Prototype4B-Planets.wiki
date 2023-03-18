@@ -7,9 +7,9 @@ For this prototype, I am going for an 'over-the-shoulder' camera that follows th
 ### Game Hypothesis
 
 Will the mechanic of going around the planets and switching planets give a sense of wonder for the players? Will they be inclined to explore the subtleties of each planet or will they be attracted to exploring different planets? Will the camera movements be smooth enough so that most players can enjoy the game without feeling nauseous in a 360 spatial environment?
-
+\n\n
 ***
-
+\n\n
 First of all, the system of spherical gravity needs to be implemented and then reproduced so that the gravity switches when colliding with a new planet.
 Also, different elements of mystery should be integrated into each planets, either to unlock a new planet or to provide other types of interactions.
 
@@ -26,15 +26,18 @@ The gravity system works great and is explained both [HERE](https://www.youtube.
 
 ### After playtesting
 
-After playtesting, I can safely say that this prototype was both succesful in its ability to entertain players and in answering most of the gaming hypothesis.
+After playtesting, I can say that this prototype succeeded in both entertaining the players and answering most of the gaming hypothesis'.
 
-First, the 360 spatial movements were helped a lot by the damping of the camera(Cinemachine) that's smoothly following the character around, since all playtesters did not feel nauseated, only mildly disoriented in some cases. However, some players experienced some degree of anxiety just by looking at empty space and jumping towards it, by fear of falling over into emptiness (_L'appel du vide_?). I believe this is because of the angle of the camera, so it should be tilted towards the ground a little more for the next iteration. Or maybe the camera should just be totally reoriented. To be explored further.
+First of all, the 360° spatial movements were greatly facilitated by the damping of the camera (Cinemachine) which follows the character smoothly, as not all players felt nauseous, only slightly disoriented in some cases. However, some players felt a certain degree of anxiety just by looking at the empty space and jumping towards it, for fear of falling into the void (L'appel du vide?). I think this is due to the camera angle, so it should be tilted a bit more towards the ground for the next iteration. Or maybe the camera should be reoriented entirely, since the top view could also work. To be explored further.
 
-Furthermore, the sense of wonder was present since all playtesters enjoyed the ability to smoothly switch planets, go around exploring tiny little worlds, get lost within the futuristic city, look at the spaceship burning, etc. The only thing that was missing was some kind of interactions, since most of the time was spent on the gravitry mechanics. When I asked the players (towards the end of playtest) if they felt like the game should include more fast-paced elements, the playtesters said it was not necessary. The sense of exploration is present and it just needs a little bit more life, like NPCs that would have parts for your spaceship so that you can repair it, or maybe some combat-oriented components, but it doesn't need a lot.
+Also, the sense of wonder was there as all testers enjoyed the ability to smoothly change planets, explore small worlds, get lost in the futuristic city, watch the spaceship burn, etc. The only thing that was missing was some kind of interaction, as most of the time the players spent time on the gravity mechanics. When I asked the players (towards the end of the playtest) if they thought the game should include more fast-paced elements, the playtesters generally replied that it was not necessary. The sense of exploration is there and it just needs a little more life, like NPCs who would have parts for your spaceship so you can repair it, or maybe some combat-oriented elements, but it doesn't need much. The exploration is done mostly via all the details that appear on the player's path and it seems enough to engage the player's curiosity. However, for now, almost all players seemed to be done exploring around the 3-4 minute mark. So it definitely needs more content.
 
-The pastel aesthetics and other textures of the game was also enjoyed and had some good comments. The low poly style works. When exploring the bigger planet with the city, a shadow reflection on the outer sphere containing the game makes a nice effect, like another world behind fog of war, or some distorted clouds. The usage of illumination and shadows in this compact world could provide another dimension to be explored. One player said it reminded him of _Journey_; another of _Grow Home_. But the best comment came from the player who said it reminded her of _Le Petit Prince_, which I like a lot and I might explore this avenue further.
+The game's pastel aesthetic and other textures were also appreciated and received good reviews. The low poly style works. When exploring the large planet with the city, a shadow reflection on the outer sphere that contains the game looks good, like another world behind a fog of war, or distorted clouds. The use of lighting and shadows in this compact world could provide another dimension to explore. Ultimately, the game needs more assets for the next iteration; might as well start to create my own. Also, the soundtrack needs to be changed for something more upbeat. The character's animation also need to be completed, although one player strangely liked that the character was just floating around.
 
-For the next iteration, more interactions (as previously mentionned) should be added so that players can actually feel like they can explore and advance in a story. NPCs should be scattered around. Different types of quests (fetch quests, delivery, combat) can be added depending on the planet.
+One player said it reminded him of _Journey_, another _Grow Home_. But the best comment came from a player who said it reminded her of _The Little Prince_ story, which is a theme I could explore further.
+
+For the next iteration, more interactions (as mentioned above) should be added so that players can really feel like they can explore and move through a story. NPCs should be scattered all over the place. Different types of quests (quest, delivery, combat) can be added depending on the planet. Also, since the player evolves into alien worlds, I could also use 'extraterrestrial' language which looks like nothing the player could remotely recognize to provide a sense of alienation. 
+
 
 Comments from the playtest : 
 - "I do not know what is happening, but this is cool!"
