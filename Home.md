@@ -6,7 +6,7 @@ For this prototype, I am going for an 'over-the-shoulder' camera that follows th
 
 ### Game Hypothesis
 
-Will the mechanic of going around the planets and switching planets give a sense of wonder for the players? Will they be inclined to explore the subtleties of each planet or will they be attracted to exploring different planets? Will the camera movements be smooth enough so that most players can enjoy the game without feeling nauseous?
+Will the mechanic of going around the planets and switching planets give a sense of wonder for the players? Will they be inclined to explore the subtleties of each planet or will they be attracted to exploring different planets? Will the camera movements be smooth enough so that most players can enjoy the game without feeling nauseous in a 360 spatial environment?
 
 ***
 
