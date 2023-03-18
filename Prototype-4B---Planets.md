@@ -1,5 +1,5 @@
 # CART315
-## PROTOTYPE 2
+## PROTOTYPE 4
 2023-03-17
 
 For this prototype, I am going for an 'over-the-shoulder' camera that follows the player smoothly. I will also explore gravitational forces with tiny planets like the 'Mario Galaxy' game.
@@ -28,7 +28,7 @@ The gravity system works great and is explained both [HERE](https://www.youtube.
 
 After playtesting, I can safely say that this prototype was both succesful in its ability to entertain players and in answering most of the gaming hypothesis.
 
-First, the 360 spatial movements were helped a lot by the damping of the camera(Cinemachine) that's smoothly following the character around, since almost all playtesters did not feel nauseated to the point of not being able to play the game. However, some players experienced some degree of anxiety just by looking at empty space and jumping towards it, by fear of falling over into emptiness. I believe this is because of the angle of the camera, so it should be tilted towards the ground a little more for the next iteration. Or maybe the camera should just be totally reoriented. To be explored further.
+First, the 360 spatial movements were helped a lot by the damping of the camera(Cinemachine) that's smoothly following the character around, since all playtesters did not feel nauseated, only mildly disoriented in some cases. However, some players experienced some degree of anxiety just by looking at empty space and jumping towards it, by fear of falling over into emptiness (_L'appel du vide_?). I believe this is because of the angle of the camera, so it should be tilted towards the ground a little more for the next iteration. Or maybe the camera should just be totally reoriented. To be explored further.
 
 Furthermore, the sense of wonder was present since all playtesters enjoyed the ability to smoothly switch planets, go around exploring tiny little worlds, get lost within the futuristic city, look at the spaceship burning, etc. The only thing that was missing was some kind of interactions, since most of the time was spent on the gravitry mechanics. When I asked the players (towards the end of playtest) if they felt like the game should include more fast-paced elements, the playtesters said it was not necessary. The sense of exploration is present and it just needs a little bit more life, like NPCs that would have parts for your spaceship so that you can repair it, or maybe some combat-oriented components, but it doesn't need a lot.
 
