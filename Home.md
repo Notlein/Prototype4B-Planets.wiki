@@ -20,7 +20,7 @@ For the prototype, 3 or 4 planets should be enough.
 
 ### Before playtesting
 
-The gravity system works great and is explained both [HERE](https://www.youtube.com/watch?v=TicipSVT-T8) and [HERE](https://www.youtube.com/watch?v=UeqfHkfPNh4). The mechanic to switch planets is a bit simple but it works great and while the player's character might get unbalanced on the occasion, it's nothing too distracting.
+The gravity system works great and is explained both [HERE](https://www.youtube.com/watch?v=TicipSVT-T8) and [HERE](https://www.youtube.com/watch?v=UeqfHkfPNh4). The mechanic to switch planets is a bit simple but works flawlessly and while the player's character might get unbalanced on the occasion, it's nothing too distracting.
 Five environments were done with more or less overlaps so that gravity can be switched while jumping on another planet. The addition of a tree bridging the gap between two planets has been provided. Only one song has been added. Each planet has its own environment : the 'giant' city on the hidden face of the big planet, the rocky desert with extraterrestrial flora, the molten lava natural satellite, the tiny planet with a forest, the snowy field with a crashed vessel (very possibly the main character's). No other interactions were added as of before playtesting.
 
 ### After playtesting
