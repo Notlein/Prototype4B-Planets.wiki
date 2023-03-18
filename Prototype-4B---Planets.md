@@ -41,8 +41,7 @@ Comments from the playtest :
 - "I feel like a goldfish."
 - "Oh dear. Oooooohhh deaaaaaaarrr!" _*that person has a mild form of vertigo_
 - "That is huuuuuuge."
-- "Can I climb on these ?"
-- "*_clips through an object_\* Ooooh I made a home "
+- "Can I climb on these?"
 - "Maybe a list of planets "
 
 
