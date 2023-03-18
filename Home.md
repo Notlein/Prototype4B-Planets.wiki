@@ -6,7 +6,7 @@ For this prototype, I am going for an 'over-the-shoulder' camera that follows th
 
 ### Game Hypothesis
 
-Will the mechanic of going around the planets and switching planets give a sense of wonder for the players? Will they be inclined to explore the subtleties of each planet or will they be attracted to exploring different planets? Will the camera movements be smooth enough so that most players can enjoy the game without feeling nauseous in a 360 spatial environment?
+Will the mechanic of going around planets and switching the gravity give a sense of wonder for the players? Will they be inclined to explore the subtleties of each planet or will they be attracted to exploring different planets in quick succession? Will the camera movements be smooth enough so that most players can enjoy the game without feeling nauseous in a 360 spatial environment?
 
 
 First of all, the system of spherical gravity needs to be implemented and then reproduced so that the gravity switches when colliding with a new planet.
@@ -14,7 +14,7 @@ Also, different elements of mystery should be integrated into each planets, eith
 
 The music should be different depending on the planet you're on.
 
-Damping will be put on the camera.
+Damping will be put on the camera with Cinemachine to test the smoothness.
 
 For the prototype, 3 or 4 planets should be enough.
 
@@ -29,7 +29,7 @@ After playtesting, I can say that this prototype succeeded in both entertaining 
 
 First of all, the 360° spatial movements were greatly facilitated by the damping of the camera (Cinemachine) which follows the character smoothly, as not all players felt nauseous, only slightly disoriented in some cases. However, some players felt a certain degree of anxiety just by looking at the empty space and jumping towards it, for fear of falling into the void (L'appel du vide?). I think this is due to the camera angle, so it should be tilted a bit more towards the ground for the next iteration. Or maybe the camera should be reoriented entirely, since the top view could also work. To be explored further.
 
-Also, the sense of wonder was there as all testers enjoyed the ability to smoothly change planets, explore small worlds, get lost in the futuristic city, watch the spaceship burn, etc. The only thing that was missing was some kind of interaction, as most of the time the players spent time on the gravity mechanics. When I asked the players (towards the end of the playtest) if they thought the game should include more fast-paced elements, the playtesters generally replied that it was not necessary. The sense of exploration is there and it just needs a little more life, like NPCs who would have parts for your spaceship so you can repair it, or maybe some combat-oriented elements, but it doesn't need much. The exploration is done mostly via all the details that appear on the player's path and it seems enough to engage the player's curiosity. However, for now, almost all players seemed to be done exploring around the 3-4 minute mark. So it definitely needs more content.
+Also, the sense of wonder was there as all testers enjoyed the ability to smoothly change planets, explore small worlds, get lost in the futuristic city, watch the spaceship burn, etc. The only thing that was missing was some kind of interaction, as most of the time the players spent time on the gravity mechanics. When I asked the players (towards the end of the playtest) if they thought the game should include more fast-paced elements, the playtesters generally replied that it was not necessary. The sense of exploration is there and it just needs a little more life, like NPCs who would have parts for your spaceship so you can repair it, or maybe some combat-oriented elements, but it doesn't need much. The exploration is done mostly via all the details that appear on the player's path and it seems enough to engage the player's curiosity. However, for now, almost all players seemed to be done exploring around the 3-4 minute mark. So it definitely needs more content and probably more planets.
 
 The game's pastel aesthetic and other textures were also appreciated and received good reviews. The low poly style works. When exploring the large planet with the city, a shadow reflection on the outer sphere that contains the game looks good, like another world behind a fog of war, or distorted clouds. The use of lighting and shadows in this compact world could provide another dimension to explore. Ultimately, the game needs more assets for the next iteration; might as well start to create my own. Also, the soundtrack needs to be changed for something more upbeat. The character's animation also need to be completed, although one player strangely liked that the character was just floating around.
 
