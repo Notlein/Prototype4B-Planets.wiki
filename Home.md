@@ -6,7 +6,7 @@ For this prototype, I am going for an 'over-the-shoulder' camera that follows th
 
 ### Game Hypothesis
 
-Will a mechanic of going around little planets and switching the gravity give a sense of wonder for the players? Will they be inclined to explore the subtleties of each planet (micro-exploration) or will they be attracted to exploring different planets (macro-exploration)? Will the camera movements be smooth enough so that most players can enjoy the game without feeling nauseous in a 360 spatial environment?
+Will a mechanic of going around little planets and switching the gravity give a sense of wonder for the players? Will they be inclined to explore the subtleties of each planet (micro-exploration) or will they be attracted to exploring different planets (macro-exploration)? And very importantly, will the camera movements be smooth enough so that most players can enjoy the game without feeling nauseous in a 360 spatial environment?
 
 
 First of all, the system of spherical gravity needs to be implemented and then reproduced so that the gravity switches when colliding with a new planet.
