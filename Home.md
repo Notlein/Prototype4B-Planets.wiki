@@ -1,5 +1,31 @@
 # CART315
-## PROTOTYPE 4
+# PROTOTYPE 4
+
+## First iterative prototype
+2023-03-24
+
+I chose my fourth prototype to pursue further iterations. I have corrected some of the problems, such as the angle of the camera (30->40). The lava planet now kills the player properly and reloads the scene. I also have corrected some minor bugs with gravity shifting.
+
+### Gaming Hypothesis
+
+Are players going to want to stay on a planet depending on the mood/music they are exposed to? Also, by distributing the NPCs scarcely, can the game become some form of 'hide and seek'? Finally, which camera angle would work better for spherical exploration?
+
+**
+
+I will be adding 3 different camera angles to provide the players with choices : the standard third person view, the first person view and a view from the top which follows the player around. Also, the NPCs will be meticulously placed in more or less hidden spots, so that it provides some sort of goal (the npcs could provide spaceship parts in a future iteration).
+
+### Before playtesting
+
+Each camera angles were adjusted to provide comfort in the spherical exploration. The player can switch between the three camera modes with 'T'. They can also now reset the scene with 'R'. The soundtracks were assigned to each planet and switch depending on which planet you're on. There is one NPC per planet, hidden within the environment. The goal will be for the players to find them. 
+
+**
+
+### After playtesting
+
+***
+***
+
+## Exploration prototype
 2023-03-17
 
 For this prototype, I am going for an 'over-the-shoulder' camera that follows the player smoothly. I will also explore gravitational forces with tiny planets like the 'Mario Galaxy' game.
