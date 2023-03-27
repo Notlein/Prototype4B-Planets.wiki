@@ -22,7 +22,15 @@ Each camera angles were adjusted to provide comfort in the spherical exploration
 
 ### After playtesting
 
-***
+Interestingly enough, there was a lot of different answers when I asked each player, towards the end of playtest, which planet they liked the most or to which they identified the most. The first planet was selected for its little spaceship that crashed, and which I still need to add a collider to. Another player chose the second planet for its calming lofi music. Also, this player mentionned that a smaller planet feels more secure, while a larger planet feels more hostile. The third planet (the rocky desert) was another player's preferred vibe because of the alien flora. Even the giant hostile city ended up being the favourite of one of the testers. This means that I should consider each planets equally in terms of quality and interactions so I can provide something for everyone.
+
+Finding the NPC on each planet was enough in most cases to entertain the players while providing some form of challenge with the spatial orientation. However, I should be adding a side menu that can be opened/closed with a key ('Tab' for example), since this would provide a nice way to keep track of current objectives and which NPC was found. This can also be an opportunity to add more objectives within the menu. On this note, one problem is that most players seem to rapidly loose focus of the objectives and would rather explore the planets freely, so having this 'Sidebar' could be useful.
+
+This iteration of the game also revealed how multiple camera angles could be used depending on the context.
+
+Ultimately, I would need to fix some things for the next iteration, as mentionned by the players:
+- 
+
 ***
 
 ## Exploration prototype
