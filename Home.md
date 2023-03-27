@@ -28,8 +28,7 @@ Finding the NPC on each planet was enough in most cases to entertain the players
 
 This iteration of the game also revealed how multiple camera angles could be used depending on the context.
 
-Ultimately, I would need to fix some things for the next iteration, as mentionned by the players:
-- 
+Ultimately, I would need to fix some things for the next iteration, as mentionned by the players
 
 ***
 
