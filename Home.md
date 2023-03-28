@@ -36,21 +36,6 @@ In the end, I would need to fix some things for the next iteration, as mentioned
 - One annoyance is that some players really want to be able to look up and down on the Y-axis, so providing about 20-30 degrees of freedom vertically would probably do the trick.
 - Orbiting planets could also be a form of mechanism to add. To be tested.
 
-Interestingly enough, there was a lot of different answers when I asked each player, towards the end of playtest, which planet they liked the most or to which they identified the most. The first planet was selected for its little spaceship that crashed, and which I still need to add a collider to. Another player chose the second planet for its calming lofi music. Also, this player mentionned that a smaller planet feels more secure, while a larger planet feels more hostile. The third planet (the rocky desert) was another player's preferred vibe because of the alien flora. Even the giant hostile city ended up being the favourite of one of the testers. This means that I should consider each planets equally in terms of quality and interactions so I can provide something for everyone.
-
-Finding the NPC on each planet was enough in most cases to entertain the players while providing some form of challenge with the spatial orientation. However, I should be adding a side menu that can be opened/closed with a key ('Tab' for example), since this would provide a nice way to keep track of current objectives and which NPC was found. This can also be an opportunity to add more objectives within the menu. On this note, one problem is that most players seem to rapidly loose focus of the objectives and would rather explore the planets freely, so having this 'Sidebar' could be useful.
-
-This iteration of the game also revealed how multiple camera angles could be used depending on the context. Between all 3 camera angles, the most opressive one was the first person view. Perhaps it can be useful in tunnels, where the third person and the top view are both inappropriate for the situation. Otherwise, the initial third person view seemed to be the preferred angle, especially when came the time to jump on a new planet since distance can sometimes be hard to evaluate. As for the top view, it proved useful to scan for things around, since it provided the players with a more general view of their surroundings. For now, all 3 camera angles can be included as there is no overlap in their respective utility.
-
-Ultimately, I would need to fix some things for the next iteration, as mentionned by the players : 
-- One important detail is to reduce the damping of the camera from a factor of 2, down to 1.5. 
-- The spherical gravity needs to be attached to a gravity field, rather than the planet's collider. A solution would be to add a second collider (trigger) that is slightly larger around the planet. This would also allow more distance between planets.
-- The NPCs **absolutely** need a way to interact with the player for the next iteration. No going around.
-- Also, a lot of objects need mesh colliders, so this needs to be added on almost all components to prevent clipping.
-- One annoyance is that some players really want to be able to look around on the Y-axis, so providing about 20-30 degrees of freedom vertically would probably do the trick.
-- Orbiting planets could also be some form of mechanic to be added. To be tested.
-
-
 
 ***
 
