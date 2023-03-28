@@ -22,13 +22,20 @@ Each camera angles were adjusted to provide comfort in the spherical exploration
 
 ### After playtesting
 
-Interestingly enough, there was a lot of different answers when I asked each player, towards the end of playtest, which planet they liked the most or to which they identified the most. The first planet was selected for its little spaceship that crashed, and which I still need to add a collider to. Another player chose the second planet for its calming lofi music. Also, this player mentionned that a smaller planet feels more secure, while a larger planet feels more hostile. The third planet (the rocky desert) was another player's preferred vibe because of the alien flora. Even the giant hostile city ended up being the favourite of one of the testers. This means that I should consider each planets equally in terms of quality and interactions so I can provide something for everyone.
+Interestingly, there was a wide range of responses when I asked each player near the end of the playtest which planet they liked or identified with the most. The first planet was chosen for its small crashed spaceship, to which I have yet to add a collider. Another player chose the second planet for its soothing lofi music. This player also mentioned that a small planet feels safer, while a large planet feels more hostile. Another player preferred the third planet (the rocky desert) for its alien flora. Even the giant, hostile city ended up being the favorite of one of the testers. This means that I should consider each planet equally in terms of quality and interactions to offer something for everyone.
 
-Finding the NPC on each planet was enough in most cases to entertain the players while providing some form of challenge with the spatial orientation. However, I should be adding a side menu that can be opened/closed with a key ('Tab' for example), since this would provide a nice way to keep track of current objectives and which NPC was found. This can also be an opportunity to add more objectives within the menu. On this note, one problem is that most players seem to rapidly loose focus of the objectives and would rather explore the planets freely, so having this 'Sidebar' could be useful.
+Finding the NPC on each planet was enough in most cases to keep the players entertained while providing some form of challenge with the spatial orientation. However, I should add a side menu that can be opened/closed with a key ('Tab' for example), as this would provide a good way to keep track of the current objectives and the NPC that was found. It can also be an opportunity to add more objectives in the menu. By the way, one of the problems is that most players seem to quickly lose sight of the objectives and prefer to explore the planets freely, so this "sidebar" could be useful to guide them.
 
-This iteration of the game also revealed how multiple camera angles could be used depending on the context.
+This iteration of the game also revealed how multiple camera angles could be used depending on the context. Of the three camera angles, the most oppressive was the first-person view. Perhaps it can be useful in tunnels, where both the third-person view and the overhead views are inappropriate for the situation. Otherwise, the initial third-person view seems to be the preferred angle, especially when jumping to a new planet, since distance can sometimes be difficult to gauge. As for the top view, it has proven to be useful for scanning the surroundings, as it allows the players to have a more general view of what is around them. For now, all 3 camera angles can be used as there is no overlap in their respective usefulness, so there is no need to remove them.
 
-Ultimately, I would need to fix some things for the next iteration, as mentionned by the players
+In the end, I would need to fix some things for the next iteration, as mentioned by the players: 
+- One important detail is to reduce the camera damping by a factor of 2 to 1.5. 
+- The spherical gravity should be attached to a gravity field, rather than the planet's collider. One solution would be to add a second, slightly larger collider (trigger) around the sphere. This would also increase the distance between each planets.
+- NPCs **absolutely** need a way to interact with the player for the next iteration. There is no way around.
+- Also, many objects need mesh colliders, so this needs to be added on almost every prefabs to avoid clipping.
+- One annoyance is that some players really want to be able to look up and down on the Y-axis, so providing about 20-30 degrees of freedom vertically would probably do the trick.
+- Orbiting planets could also be a form of mechanism to add. To be tested.
+
 
 ***
 
