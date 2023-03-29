@@ -35,6 +35,7 @@ In the end, I would need to fix some things for the next iteration, as mentioned
 - Also, many objects need mesh colliders, so this needs to be added on almost every prefabs to avoid clipping.
 - One annoyance is that some players really want to be able to look up and down on the Y-axis, so providing about 20-30 degrees of freedom vertically would probably do the trick.
 - Orbiting planets could also be a form of mechanism to add. To be tested.
+- Also, I need to normalize the music, since some songs are louder than others.
 
 
 ***
