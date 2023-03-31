@@ -1,6 +1,24 @@
 # CART315
 # PROTOTYPE 4
 
+## Second iterative prototype
+2023-03-31
+
+For the second iteration, I chose to mainly focus on bug fixing, mood building and NPC interaction.
+
+### Gaming Hypothesis
+
+Will the addition of tunnels provide new ways to explore the planets or travel between them. Will the players get disoriented by the new variable gravity that depends on the planet size. Also, now that NPCs are talking, the spaceship parts pickable and  will the players be encouraged to finish the game rather than just exploring ?
+
+**
+
+I have added texts for all aliens as well as a spaceship part next to them. A starting screen and a final scene once you go back to your spaceship with all 4 parts have been added to provide a sense of completion. Other than that, this week was mostly spent on bug fixes 
+
+
+
+***
+
+
 ## First iterative prototype
 2023-03-24
 
