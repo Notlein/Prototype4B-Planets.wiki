@@ -15,6 +15,29 @@ Will the addition of tunnels provide new ways to explore the planets or travel b
 I have added texts for all aliens as well as a spaceship part next to them. A starting screen and a final scene once you go back to your spaceship with all 4 parts have been added to provide a sense of completion. Other than that, this week was mostly spent on bug fixes 
 
 
+### After playtesting
+
+The first observation is that the addition of NPCs, parts and texts adds a lot of life to the game and gives a good sense of semi-linear exploration. However, it's not enough to really engage players in any form of spaceship parts quest. Even with the objective reminder at the top of the screen, about half of the players ended up just wanting to explore the planets, rather than pursue the actual objective. Some players wanted more obvious ways to indicate where to go, such as an arrow-shaped pointer, but I feel like providing obvious ways to guide players would go against the "hide and seek" component of the 360 exploration genre I'm trying to build. One player suggested making the pickup parts shiny. This, along with a help menu that you can look at ('Tab'), would probably be a good solution to the problem of exploration versus goal completion. Also, no player managed to reach the end of the game by collecting all 4 pieces within 7 minutes.
+
+Another interesting observation regarding exploration is that adding a darker tone to the game also added an interesting mechanic around the dark side of planets. I could imagine a later iteration that includes planets orbiting a sun (or several), so the shadowed part could change on some planets depending on their revolution and orbit. This shadow part could be used to hide things, but also as a death mechanic.
+
+In this prototype, the difference in gravity between the planets ended up being overdone, as the small planet had an overpowering jump that ended up disorienting the players. What happens is that the players end up floating in the air for a while after they jump with the small planet's gravity. They have to wait a while before they come down and touch the ground. In this floating state, the player can neither act nor have any control, which makes the experience unpleasant, disorienting but also useless from a gameplay point of view. Different gravities should be tested on each planet to see which one would work best in the context of the planet, regardless of its mass. Therefore, the little planet's gravity, for example, should be toned down, even though the smaller gravity would make it look more 'realistic'.
+
+As for adding tunnels, no player ended up using them naturally in the flow of the game, since no one could get to that point (tunnels are used once you have all 4 parts and are on the high gravity planet. This part of my previous hypothesis has not been answered yet.
+
+In terms of performance, there seems to be some lag between the moment you click 'play' in the home menu and the moment the main scene starts. Another important detail is that placing the restart button next to the camera switch button is not a good idea, as a player may want to switch cameras and end up pressing the restart button, which is more than a slight annoyance.
+
+Another problem is that it is possible to clip through planets if the players get stuck between two converging colliders (the planet's and an object's, such as the spaceship). If the player ends up clipping through the planet, they will be stuck in the centre for a while, but will eventually come up to the surface for some reason. I need to check if there is a way to provide more powerful colliders to prevent this from happening.
+
+Other things to add for the latest prototype: 
+- Animations for player movement, more NPCs
+- Provide a drawn map of objectives that can be opened with 'Tab'.
+- Find a way to unblock the Y-axis of the camera
+- If possible, little animation for players who finish the game
+- Stronger contrast in lighting and use of shadow fog
+- (Maybe) add a death mechanism for the shaded part of a planet (could be done with a line of sight for the sun/light source).
+
+
 
 ***
 
