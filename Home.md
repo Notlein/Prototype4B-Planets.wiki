@@ -5,7 +5,7 @@
 ## Third iterative prototype
 2023-04-14
 
-For the last iteration, I will adjust for better lighting and less fog, and I provide a 2D map accessible with "Tab".
+For the last iteration, I will adjust for better lighting and less fog, and I will provide a 2D map accessible with "Tab".
 
 ### Gaming Hypothesis
 
