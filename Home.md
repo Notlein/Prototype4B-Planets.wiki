@@ -1,6 +1,29 @@
 # CART315
 # PROTOTYPE 4
 
+
+## Third iterative prototype
+2023-04-14
+
+For the last iteration, I will adjust for better lighting and less fog, and I provide a 2D map accessible with "Tab".
+
+### Gaming Hypothesis
+
+Ultimetaly, I believe that the last element that was needed to orient the players through the game was the inclusion of the map, which I believe will allow a better understanding of the objectives. Therefore, all notes taken for this iteration will be focused around the user interaction with the map. Will it be enough
+
+**
+
+The map was added and I tried to push for an artistic style. Also, the lighting is better, the fog has been reduced by 75% and we can see the starry sky 😄 
+
+
+
+### After playtesting
+
+
+
+***
+
+
 ## Second iterative prototype
 2023-03-31
 
