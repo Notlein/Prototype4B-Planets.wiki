@@ -16,9 +16,19 @@ Ultimetaly, I believe that the last element that was needed to orient the player
 The map was added and I tried to push for an artistic style. Also, the lighting is better, the fog has been reduced by 75% and we can see the starry sky 😄 
 
 
-
 ### After playtesting
 
+In the end, this last game hypothesis proved correct in assuming that the last element needed was the inclusion of a map. It did guide the players through a more linear and step-by-step process. However, it remained cryptic enough that it did not provide additional clues that would make the game easier.
+
+On this last point, it is clear that some players expected a glowing icon to tell them where they were on the map and how far they were from the next part of the spaceship. To them, it didn't make sense that the player couldn't see themselves on a map, probably because of geolocation (Google Maps, Apple maps). However, when I made the map non-interactive, my intention was clearly to provide a feeling similar to a real paper map. This is also why the visual cues on the map are somewhat abstract and loosely integrated like a collage. In fact, one player said that it reminded them of a pirate map, which was kind of the point in the first place.
+
+Another interesting point was that a couple of players were confused by the depiction of the alien on the first planet (on the map), as they thought it was them instead of an alien. Since some of the symbols were misinterpreted on the map, I would have to change some visual elements to make the semantics clearer.
+
+Finally, one last comment was made by two testers, and that was the addition of a chime and/or a glow for the spaceship parts that are scattered around. While not a big deal, it would probably add some satisfaction when picking up the pieces.
+
+Otherwise, the feedback was good and provided enough data to support the latter hypothesis. However, it should be noted that no player managed to complete the game and reach the end. One player did manage to find all 4 pieces before the time was up, though.
+
+To conclude these iterations (for now), the current state of the game could be considered a sort of introduction or tutorial to a much larger game, which would include multiple alien solar systems, hyperspace travel, and probably some laser gun action. The map should be an important element like the game booklet '[Tunic](https://fr.wikipedia.org/wiki/Tunic)', providing clues, secrets and directions to achieve the game objectives without being obvious. That map should also be expansive and provide the player with a giant colorfoul canvas that could be printed on completion.
 
 
 ***
