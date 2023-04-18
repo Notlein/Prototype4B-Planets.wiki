@@ -28,7 +28,8 @@ Finally, one last comment was made by two testers, and that was the addition of 
 
 Otherwise, the feedback was good and provided enough data to support the latter hypothesis. However, it should be noted that no player managed to complete the game and reach the end. One player did manage to find all 4 pieces before the time was up, though.
 
-To conclude these iterations (for now), the current state of the game could be considered a sort of introduction or tutorial to a much larger game, which would include multiple alien solar systems, hyperspace travel, and probably some laser gun action. The map should be an important element like the game booklet '[Tunic](https://fr.wikipedia.org/wiki/Tunic)', providing clues, secrets and directions to achieve the game objectives without being obvious. That map should also be expansive and provide the player with a giant colorfoul canvas that could be printed on completion.
+To conclude these iterations (for now), the current state of the game could be considered a sort of introduction or tutorial to a much larger game, which would include multiple alien solar systems, hyperspace travel, and probably some laser gun action, although in a limited capacity. The map should be an important element like the game booklet in the game '[Tunic](https://fr.wikipedia.org/wiki/Tunic)', providing clues, secrets and directions to achieve the game objectives without being obvious. That map should also be expansive and provide the player with a giant colorfoul canvas that could be printed on completion.
+
 
 
 ***
