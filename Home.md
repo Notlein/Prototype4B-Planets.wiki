@@ -9,7 +9,7 @@ For the last iteration, I will adjust for better lighting and less fog, and I wi
 
 ### Gaming Hypothesis
 
-Ultimately, I believe that the last element that was needed to orient the players through the game was the inclusion of a map with 'X' marks for spaceship parts, which I believe will allow a better understanding of the objectives. Therefore, all notes taken for this iteration will be focused around the user interaction with the map. 
+Ultimately, I believe that the last element that was needed to orient the players through the game was the inclusion of a map with 'X' marks for spaceship parts, which I believe will allow a better understanding of the objectives. Therefore, all notes taken for this iteration will be focused around the user interaction with the map. Will the players experience the game more clearly now that this will be added ?
 
 **
 
